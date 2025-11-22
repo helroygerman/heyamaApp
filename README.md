@@ -34,7 +34,7 @@ Licence
 
 ---
 
-Si vous souhaitez que j'ajoute un `LICENSE` ou que je prépare un `README` plus détaillé (badges, exemples de contributions, CI), dites-le-moi.
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
